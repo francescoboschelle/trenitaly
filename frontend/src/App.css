@@ -1,0 +1,159 @@
+#root {
+  width: 100%;
+}
+
+.navbar-trenitaly {
+  background: linear-gradient(135deg, var(--trenitaly-red) 0%, var(--trenitaly-red-dark) 100%);
+}
+
+.navbar-trenitaly .navbar-brand,
+.navbar-trenitaly .nav-link,
+.navbar-trenitaly .navbar-text {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.navbar-trenitaly .nav-link:hover {
+  color: #fff !important;
+}
+
+.navbar-trenitaly .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.navbar-trenitaly .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.search-card {
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+}
+
+.time-display {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.time-arrow {
+  color: var(--trenitaly-red);
+  font-size: 1.25rem;
+}
+
+.station-name {
+  font-weight: 500;
+  color: #555;
+}
+
+.auth-card {
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 2rem rgba(0, 0, 0, 0.1);
+}
+
+.auth-card .card-header {
+  background: linear-gradient(135deg, var(--trenitaly-red) 0%, var(--trenitaly-red-dark) 100%);
+  color: white;
+  border-radius: 1rem 1rem 0 0 !important;
+  padding: 1.5rem;
+}
+
+.booking-card {
+  border: none;
+  border-radius: 0.75rem;
+  box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.075);
+  transition: box-shadow 0.2s;
+}
+
+.booking-card:hover {
+  box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.booking-card.cancelled {
+  opacity: 0.7;
+}
+
+.booking-code {
+  font-family: 'Courier New', monospace;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--trenitaly-red);
+}
+
+.route-display {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.route-station {
+  text-align: center;
+}
+
+.route-line {
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(90deg, var(--trenitaly-red), var(--trenitaly-red-light));
+  position: relative;
+}
+
+.route-line::before,
+.route-line::after {
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: var(--trenitaly-red);
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.route-line::before {
+  left: -5px;
+}
+
+.route-line::after {
+  right: -5px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: #6c757d;
+}
+
+.empty-state i {
+  margin-bottom: 1rem;
+  opacity: 0.5;
+}
+
+.page-header {
+  border-bottom: 3px solid var(--trenitaly-red);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.popular-route-card {
+  border: none;
+  border-radius: 0.75rem;
+  box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.075);
+}
+
+.popular-route-card .route-icon {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--trenitaly-red);
+  color: white;
+  border-radius: 50%;
+  font-size: 0.75rem;
+}
+
+.popular-route-card .route-icon-destination {
+  background: var(--trenitaly-red-light);
+}
+

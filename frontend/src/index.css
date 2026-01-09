@@ -1,0 +1,106 @@
+:root {
+  --trenitaly-red: #c62828;
+  --trenitaly-red-dark: #8e0000;
+  --trenitaly-red-light: #ff5f52;
+  --trenitaly-accent: #ffcdd2;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--trenitaly-red);
+  --bs-btn-border-color: var(--trenitaly-red);
+  --bs-btn-hover-bg: var(--trenitaly-red-dark);
+  --bs-btn-hover-border-color: var(--trenitaly-red-dark);
+  --bs-btn-active-bg: var(--trenitaly-red-dark);
+  --bs-btn-active-border-color: var(--trenitaly-red-dark);
+  --bs-btn-disabled-bg: var(--trenitaly-red);
+  --bs-btn-disabled-border-color: var(--trenitaly-red);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--trenitaly-red);
+  --bs-btn-border-color: var(--trenitaly-red);
+  --bs-btn-hover-bg: var(--trenitaly-red);
+  --bs-btn-hover-border-color: var(--trenitaly-red);
+  --bs-btn-active-bg: var(--trenitaly-red);
+  --bs-btn-active-border-color: var(--trenitaly-red);
+}
+
+.text-primary {
+  color: var(--trenitaly-red) !important;
+}
+
+.bg-primary {
+  background-color: var(--trenitaly-red) !important;
+}
+
+.border-primary {
+  border-color: var(--trenitaly-red) !important;
+}
+
+a {
+  color: var(--trenitaly-red);
+}
+
+a:hover {
+  color: var(--trenitaly-red-dark);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--trenitaly-red-light);
+  box-shadow: 0 0 0 0.25rem rgba(198, 40, 40, 0.25);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.price-display {
+  color: var(--trenitaly-red);
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, var(--trenitaly-red) 0%, var(--trenitaly-red-dark) 100%);
+  color: white;
+  padding: 3rem 0;
+}
+
+.trip-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.trip-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.badge.bg-success-subtle {
+  background-color: #d4edda !important;
+  color: #155724 !important;
+}
+
+.badge.bg-danger-subtle {
+  background-color: #f8d7da !important;
+  color: #721c24 !important;
+}
+
+.main-content {
+  min-height: calc(100vh - 76px);
+}
+
+.spinner-border.text-primary {
+  color: var(--trenitaly-red) !important;
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 2rem 0;
+  }
+  
+  .hero-section h1 {
+    font-size: 1.75rem;
+  }
+}
